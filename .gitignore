@@ -1,0 +1,19 @@
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Ignore zip, binaries
+*.zip
+*.tar.gz
+*.exe
+
+# Ignore editor configs
+.vscode/
+.idea/
+*.swp
+
+# Ignore other OS files
+.DS_Store
+Thumbs.db
